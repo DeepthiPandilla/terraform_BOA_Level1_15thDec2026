@@ -112,3 +112,8 @@ aws  s3  ls
 
 
 <img src="aws1.png">
+
+
+### terraform docs to find aws s3 resource section 
+
+<img src="aws2.png">
