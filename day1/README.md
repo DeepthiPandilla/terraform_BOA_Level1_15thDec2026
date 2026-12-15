@@ -11,3 +11,7 @@
 ### the new way of provisioning infra using IAC 
 
 <img src="iac1.png">
+
+## Intro to terraform IAC 
+
+<img src="iac2.png">
