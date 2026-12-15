@@ -10,3 +10,13 @@ resource "aws_s3_bucket" "example" {
 
   bucket = "ashutoshh-terraform-bofa-15thdec2026"
 }
+
+
+# creating folder inside my bucket 
+
+resource "aws_s3_object" "example" {
+    bucket = aws_s3_bucket.example.id
+    key = "ashu_data/" # the trailing slash make it appear as a folder
+    content = "" # empty object
+  
+}
