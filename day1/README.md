@@ -88,3 +88,27 @@ name = "Hello from terraform !"
 [ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
 
 ```
+
+## Intro to HCL -- starting with keywords 
+
+<img src="hcl1.png">
+
+
+### terraform connect to aws
+
+<img src="hcl2.png">
+
+### checking aws connection from terraform machine 
+
+```
+aws  s3  ls 
+2026-04-27 13:28:42 ashutoshh-tf-test-bucket
+2024-06-18 10:32:50 delvex-software-center
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+
+```
+
+### aws service for terraform -- understanding 
+
+
+<img src="aws1.png">
