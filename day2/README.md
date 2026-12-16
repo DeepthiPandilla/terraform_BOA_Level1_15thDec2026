@@ -94,3 +94,38 @@ var.vm_name
 aws_instance.vm1: Refreshing state... [id=i-0bc7673fdc9466
 
 ```
+
+### printing details 
+
+```
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform state list
+aws_instance.vm1
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform state show aws_instance.vm1
+# aws_instance.vm1:
+resource "aws_instance" "vm1" {
+    ami                                  = "ami-0bb3490d9a4868f22"
+    arn                                  = "arn:aws:ec2:us-east-2:992382386705:instance/i-0bc7673fdc9466698"
+    associate_public_ip_address          = true
+    availability_zone                    = "us-east-2b"
+    disable_api_stop                     = false
+
+```
+
+### updating output section 
+
+```
+vm_state_info = "running"
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform  output 
+public_ip_vm = "3.132.212.28"
+vm_state_info = "running"
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+
+```
+
+### storing output in a file 
+
+```
+18  terraform init 
+  119  terraform plan
+  120  terraform apply 
+```
