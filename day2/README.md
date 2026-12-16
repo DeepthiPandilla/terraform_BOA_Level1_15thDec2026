@@ -73,3 +73,8 @@ the following symbols:
    93  terraform apply   -target aws_s3_object.uploading_file 
    94  history 
 ```
+
+### variable concept in HCL 
+
+<img src="var1.png">
+
