@@ -78,3 +78,8 @@ the following symbols:
 
 <img src="var1.png">
 
+### creating new structure for ec2 / vm service 
+
+```
+touch  variables.tf  outputs.tf   providers.tf   main.tf
+```
