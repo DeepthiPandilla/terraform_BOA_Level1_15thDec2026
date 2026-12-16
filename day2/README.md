@@ -129,3 +129,12 @@ vm_state_info = "running"
   119  terraform plan
   120  terraform apply 
 ```
+
+### using external file to pass values of variables 
+
+```
+
+ 127  terraform plan -var-file values.tfvars 
+  128  terraform apply  -var-file values.tfvars 
+  
+```
