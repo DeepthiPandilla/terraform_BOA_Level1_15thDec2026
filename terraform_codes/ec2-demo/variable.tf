@@ -24,3 +24,9 @@ variable "login_key_name" {
     default = "ashu-datadog"
   
 }
+
+# vm name 
+
+variable "vm_name" {
+  
+}
