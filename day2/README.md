@@ -83,3 +83,14 @@ the following symbols:
 ```
 touch  variables.tf  outputs.tf   providers.tf   main.tf
 ```
+
+### updating variable without default section and plan gonna ask values
+
+```
+terraform  plan 
+var.vm_name
+  Enter a value: ashutoshh-vm1
+
+aws_instance.vm1: Refreshing state... [id=i-0bc7673fdc9466
+
+```
