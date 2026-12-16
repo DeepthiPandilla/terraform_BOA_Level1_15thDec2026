@@ -49,3 +49,27 @@ the following symbols:
   + create
 
 ```
+
+### terraform state understanding 
+
+<img src="state1.png">
+
+### checking terraform state details 
+
+```
+ 82  terraform  state list
+   83  terraform  state show aws_s3_object.creating_folder 
+   84  terraform  state show aws_s3_object.uploading_file
+```
+
+### target particular resources 
+
+```
+ terraform  state list
+   89  terraform destroy  -target aws_s3_object.uploading_file 
+   90  terraform  state list
+   91  history 
+   92  terraform plan 
+   93  terraform apply   -target aws_s3_object.uploading_file 
+   94  history 
+```
