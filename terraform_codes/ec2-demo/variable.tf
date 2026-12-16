@@ -30,3 +30,6 @@ variable "login_key_name" {
 variable "vm_name" {
   
 }
+
+# vpc variable 
+variable "vpc_existing_id" {}

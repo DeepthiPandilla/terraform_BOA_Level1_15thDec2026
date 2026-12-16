@@ -136,5 +136,10 @@ vm_state_info = "running"
 
  127  terraform plan -var-file values.tfvars 
   128  terraform apply  -var-file values.tfvars 
-  
+
 ```
+
+### using aws VPC to networking purpose 
+
+<img src="vpc.png">
+
