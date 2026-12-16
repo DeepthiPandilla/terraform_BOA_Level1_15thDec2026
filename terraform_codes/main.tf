@@ -20,7 +20,7 @@ resource "aws_s3_object" "example_obj_create" {
 
 resource "aws_s3_object" "upload" {
   bucket = aws_s3_bucket.example.id
-  key    = "ashu_data/ashu.txt"
+  key    = "   ashu_data/ashu.txt"
   source = "ashu.txt"
 
   # The filemd5() function is available in Terraform 0.11.12 and later

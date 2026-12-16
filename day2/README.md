@@ -1,1 +1,51 @@
 # terraform_BOA_Level1_15thDec2026
+
+### Revision 
+
+<img src="rev1.png">
+
+### backup day1 code 
+
+```
+ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ ls
+ashu.txt  existing_s3.tf  main.tf.backup  output.tf.backup  provider.tf  terraform.tfstate  terraform.tfstate.backup
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ mkdir  day1-backup
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ ls
+ashu.txt  day1-backup  existing_s3.tf  main.tf.backup  output.tf.backup  provider.tf  terraform.tfstate  terraform.tfstate.backup
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ mv  *.tf  day1-backup/
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ mv  *.backup  day1-backup/
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+
+
+```
+
+### terraform fmt 
+
+```
+terraform  fmt 
+main.tf
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform  fmt 
+main.tf
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform  fmt 
+main.tf
+providers.tf
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+
+```
+
+### terraform apply 
+
+```
+   70  history 
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ terraform apply  --auto-approve  
+data.aws_s3_bucket.selected: Reading...
+data.aws_s3_bucket.selected: Read complete after 1s [id=ashutoshh-tf-test-bucket]
+
+Terraform used the selected providers to generate the following execution plan. Resource actions are indicated with
+the following symbols:
+  + create
+
+```
