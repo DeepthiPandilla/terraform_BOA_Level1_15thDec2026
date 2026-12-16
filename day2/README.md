@@ -146,3 +146,14 @@ vm_state_info = "running"
 ### understanding the order or tf codes
 
 <img src="vpc1.png">
+
+### terraform to particular resource
+
+```
+ 143  terraform apply -target aws_security_group.allow_tls
+  144  history 
+  145  terraform apply -target aws_vpc_security_group_ingress_rule.allow_tls_ipv4
+  146  history 
+[ec2-user@ip-172-31-40-6 ashu_terraform_codes]$ 
+
+```
