@@ -143,3 +143,6 @@ vm_state_info = "running"
 
 <img src="vpc.png">
 
+### understanding the order or tf codes
+
+<img src="vpc1.png">
