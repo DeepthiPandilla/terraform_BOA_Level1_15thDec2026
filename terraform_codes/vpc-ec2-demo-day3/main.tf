@@ -4,6 +4,18 @@ resource "tls_private_key" "rsa-4096-example" {
   rsa_bits  = 4096
 }
 
+# creating aws key pair and register public key to aws portal 
+resource "aws_key_pair" "deployer" {
+  key_name   = var.login_key_name
+  public_key = tls_private_key.rsa-4096-example.public_key_openssh
+}
+
+# storing private key in current machine 
+resource "local_file" "ashu_keyfile" {
+  content = tls_private_key.rsa-4096-example.private_key_pem
+  filename = "${path.module}/${var.login_key_name}.pem"  
+}
+
 # creating ec2 vm 
 
 resource "aws_instance" "vm1" {
