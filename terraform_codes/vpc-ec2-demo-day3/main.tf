@@ -1,3 +1,9 @@
+# RSA key of size 4096 bits
+resource "tls_private_key" "rsa-4096-example" {
+  algorithm = "RSA"
+  rsa_bits  = 4096
+}
+
 # creating ec2 vm 
 
 resource "aws_instance" "vm1" {
