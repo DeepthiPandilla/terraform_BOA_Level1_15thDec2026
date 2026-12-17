@@ -55,3 +55,21 @@ aws_instance.vm1: Refreshing state... [id=i-0bc6a6d9feb590f22]
 
 <img src="tfscm.png">
 
+### Understanding git operations to push code to remote repo 
+
+<img src="gitpush.png">
+
+### sharing process
+
+```
+193  git clone  https://github.com/redashu/terraform_bofa_L1cicd_dec182026.git
+  194  ls
+  195  cp  *.tf  terraform_bofa_L1cicd_dec182026/
+  196  cp terraform.tfvars  terraform_bofa_L1cicd_dec182026/
+  197  cd terraform_bofa_L1cicd_dec182026/
+  198  ls
+  199  git add .
+  200  git commit  -m "updates code version "
+  201  git push 
+
+```
