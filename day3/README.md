@@ -50,3 +50,8 @@ aws_instance.vm1: Refreshing state... [id=i-0bc6a6d9feb590f22]
 
 
 ```
+
+### deploying terraform codes using cicd + scm repo 
+
+<img src="tfscm.png">
+
