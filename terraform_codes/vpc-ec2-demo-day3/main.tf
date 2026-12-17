@@ -1,3 +1,4 @@
+
 # RSA key of size 4096 bits
 resource "tls_private_key" "rsa-4096-example" {
   algorithm = "RSA"
@@ -8,20 +9,24 @@ resource "tls_private_key" "rsa-4096-example" {
 resource "aws_key_pair" "deployer" {
   key_name   = var.login_key_name
   public_key = tls_private_key.rsa-4096-example.public_key_openssh
+  depends_on = [ tls_private_key.rsa-4096-example ]
 }
 
 # storing private key in current machine 
 resource "local_file" "ashu_keyfile" {
   content = tls_private_key.rsa-4096-example.private_key_pem
   filename = "${path.module}/${var.login_key_name}.pem"  
+  depends_on = [ aws_key_pair.deployer ]
 }
 
 # creating ec2 vm 
-
 resource "aws_instance" "vm1" {
     ami = var.aws_ami_id
     instance_type = var.vm_size
     key_name = var.login_key_name
+    # using security group we created 
+    vpc_security_group_ids = [aws_security_group.allow_tls.id]
+    depends_on = [ aws_key_pair.deployer ]
     # giving vm a name 
     tags = {
       Name = var.vm_name
