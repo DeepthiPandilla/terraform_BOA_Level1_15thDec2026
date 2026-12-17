@@ -31,6 +31,21 @@ resource "aws_instance" "vm1" {
     tags = {
       Name = var.vm_name
     }
+    # lets use provisioner to install httpd software
+  provisioner "remote-exec" {
+    inline = [ 
+      "sudo dnf install httpd -y",
+      "sudo systemctl enable --now httpd"
+     ] 
+  }
+  # define connection to connect vm 
+  connection {
+    type = "ssh"
+    user = "ec2-user"
+    host = self.public_ip
+    timeout = "3m"
+    private_key = file("${path.module}/${var.login_key_name}.pem")
+  }
   
 }
 
